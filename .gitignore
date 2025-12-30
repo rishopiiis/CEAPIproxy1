@@ -45,4 +45,9 @@ mvnw.cmd
 ## Miscellaneous
 ##############################
 *.log
-		
+		openJdk-25/
+*.jar
+target/
+.classpath
+.project
+.settings/
